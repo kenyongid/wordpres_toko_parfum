@@ -1,0 +1,2 @@
+[WP STAGING Shutdown Function][E_ERROR][2025-07-04 14:07:07] Out of memory (allocated 182452224) (tried to allocate 32768 bytes) - File: C:\laragon\www\rayasah\rayasah\wp-content\plugins\hello-plus\classes\ehp-button.php Line: 645 | Is it Fatal Error? Yes | Is it Thrown by WP STAGING? No
+[WP STAGING Shutdown Function][E_ERROR][2025-07-04 14:27:34] Out of memory (allocated 169869312) (tried to allocate 32768 bytes) - File: C:\laragon\www\rayasah\rayasah\wp-admin\includes\update.php Line: 566 | Is it Fatal Error? Yes | Is it Thrown by WP STAGING? No

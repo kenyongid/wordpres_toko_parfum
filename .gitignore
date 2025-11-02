@@ -1,0 +1,19 @@
+# Ignore ALL WordPress Backup Files
+*.wpress
+*.wpstg
+*.sql
+
+# Ignore wp-content/uploads (media files are often large)
+wp-content/uploads/
+
+# Ignore wp-content/cache
+wp-content/cache/
+
+# Ignore any staging/backup folders
+wp-content/backups/
+wp-content/wp-staging/
+
+# Tambahkan ini jika ini adalah proyek Laravel murni (opsional)
+# /vendor
+# /.env
+# /node_modules
